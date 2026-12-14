@@ -12,7 +12,7 @@ _Last updated: December 2026_
 - Building **[Blueprint](https://github.com/simonteague6/Blueprint)**, a local-first learning planner and MCP server for AI agents.
 - Applying to Summer 2027 software engineering internships.
 - Reading **Deep Work** by Cal Newport.
-- Working through **NeetCode 75** and a **Java Foundations Lab**.
+- Focusing on CS fundamentals and working through **NeetCode 75**.
 - Using OpenCode with Matt Pocock's skills to direct AI-assisted development through specs, issues, and PRs.
 <!-- now:end -->
 
